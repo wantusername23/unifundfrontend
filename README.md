@@ -1,3 +1,8 @@
+#How to run the website
+
+1. Run unifundemo
+2. Use command 'npm start' at unifundfrontend 
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
